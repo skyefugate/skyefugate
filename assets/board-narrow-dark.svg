@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="268" viewBox="0 0 480 268" role="img" aria-labelledby="t d" aria-label="Last 12 months: 61 contributions (-6 since 2026-12-06), 43 commits (-6 since 2026-12-06), 7 pull requests (+0 since 2026-12-06), 0 reviews (+0 since 2026-12-06), 3 issues (+0 since 2026-12-06), 6 followers (+0 since 2026-12-06), 0 stars (+0 since 2026-12-06). Current streak 0 days, longest 3, active 15 of 365 days, 5 public repos, 5 languages. Ship It (share of my public PRs that merged): 80% · 8/10. Night Owl (peak commit hour, Central time): 11 pm · 53%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%.">
-<title id="t">Skye Fugate, last 12 months, 2026-12-07</title>
-<desc id="d">Last 12 months: 61 contributions (-6 since 2026-12-06), 43 commits (-6 since 2026-12-06), 7 pull requests (+0 since 2026-12-06), 0 reviews (+0 since 2026-12-06), 3 issues (+0 since 2026-12-06), 6 followers (+0 since 2026-12-06), 0 stars (+0 since 2026-12-06). Current streak 0 days, longest 3, active 15 of 365 days, 5 public repos, 5 languages. Ship It (share of my public PRs that merged): 80% · 8/10. Night Owl (peak commit hour, Central time): 11 pm · 53%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="268" viewBox="0 0 480 268" role="img" aria-labelledby="t d" aria-label="Last 12 months: 61 contributions (+0 since 2026-12-07), 43 commits (+0 since 2026-12-07), 7 pull requests (+0 since 2026-12-07), 0 reviews (+0 since 2026-12-07), 3 issues (+0 since 2026-12-07), 6 followers (+0 since 2026-12-07), 0 stars (+0 since 2026-12-07). Current streak 0 days, longest 3, active 15 of 365 days, 5 public repos, 5 languages. Ship It (share of my public PRs that merged): 80% · 8/10. Night Owl (peak commit hour, Central time): 11 pm · 60%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%.">
+<title id="t">Skye Fugate, last 12 months, 2026-12-08</title>
+<desc id="d">Last 12 months: 61 contributions (+0 since 2026-12-07), 43 commits (+0 since 2026-12-07), 7 pull requests (+0 since 2026-12-07), 0 reviews (+0 since 2026-12-07), 3 issues (+0 since 2026-12-07), 6 followers (+0 since 2026-12-07), 0 stars (+0 since 2026-12-07). Current streak 0 days, longest 3, active 15 of 365 days, 5 public repos, 5 languages. Ship It (share of my public PRs that merged): 80% · 8/10. Night Owl (peak commit hour, Central time): 11 pm · 60%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%.</desc>
 <defs>
 <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="460" y2="0"><stop offset="0" stop-color="#8AB8FF"/><stop offset="0.333333" stop-color="#5794F2"/><stop offset="0.666667" stop-color="#B877D9"/><stop offset="1" stop-color="#FF7383"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8AB8FF"/><stop offset="0.333333" stop-color="#5794F2"/><stop offset="0.666667" stop-color="#B877D9"/><stop offset="1" stop-color="#FF7383"/></linearGradient>
@@ -124,21 +124,21 @@ text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Libera
 <text class="f v" x="20" y="46" opacity="0" style="animation-delay:0.68s">6B</text>
 <text class="f v" x="20" y="46" opacity="0" style="animation-delay:0.73s">6&lt;</text>
 <text class="r v" x="20" y="46" style="animation-delay:0.78s">61</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.10s">&gt;+</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.15s">7$</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.20s">72</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.25s">=B</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.30s">0%</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.35s">*2</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.40s">%=</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.45s">−0</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.50s">−/</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.55s">−#</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.60s">−&amp;</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.65s">−A</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.70s">−=</text>
-<text class="f d dn" x="46.6" y="46" opacity="0" style="animation-delay:0.75s">−6</text>
-<text class="r d dn" x="46.6" y="46" style="animation-delay:0.80s">−6</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.10s">/%</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.15s">A%</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.20s">5/</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.25s">7=</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.30s">E&gt;</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.35s">EF</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.40s">C0</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.45s">±#</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.50s">±$</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.55s">±9</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.60s">±3</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.65s">±=</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.70s">±*</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.75s">±0</text>
+<text class="r d mu" x="46.6" y="46" style="animation-delay:0.80s">±0</text>
 <text class="f lb" x="130" y="26" fill="#B877D9" opacity="0" style="animation-delay:0.12s">+#+&amp;E&lt;1</text>
 <text class="f lb" x="130" y="26" fill="#B877D9" opacity="0" style="animation-delay:0.17s">4&gt;062A=</text>
 <text class="f lb" x="130" y="26" fill="#B877D9" opacity="0" style="animation-delay:0.23s">C0BAB#C</text>
@@ -169,21 +169,21 @@ text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Libera
 <text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.75s">42</text>
 <text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.80s">43</text>
 <text class="r v" x="130" y="46" style="animation-delay:0.85s">43</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.17s">&gt;+</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.22s">7$</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.28s">72</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.33s">=B</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.38s">0%</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.42s">*2</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.48s">%=</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.53s">−0</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.57s">−/</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.62s">−#</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.68s">−&amp;</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.73s">−A</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.78s">−=</text>
-<text class="f d dn" x="156.6" y="46" opacity="0" style="animation-delay:0.82s">−6</text>
-<text class="r d dn" x="156.6" y="46" style="animation-delay:0.88s">−6</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.17s">/%</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.22s">A%</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.28s">5/</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.33s">7=</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.38s">E&gt;</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.42s">EF</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.48s">C0</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.53s">±#</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.57s">±$</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.62s">±9</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.68s">±3</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.73s">±=</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.78s">±*</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.82s">±0</text>
+<text class="r d mu" x="156.6" y="46" style="animation-delay:0.88s">±0</text>
 <text class="f lb" x="240" y="26" fill="#FF9830" opacity="0" style="animation-delay:0.20s">$FB</text>
 <text class="f lb" x="240" y="26" fill="#FF9830" opacity="0" style="animation-delay:0.25s">C3&gt;</text>
 <text class="f lb" x="240" y="26" fill="#FF9830" opacity="0" style="animation-delay:0.30s">02E</text>
@@ -694,21 +694,21 @@ text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Libera
 <text class="f sk" x="246" y="226" fill="#B877D9" opacity="0" style="animation-delay:1.40s">Night O9&lt;</text>
 <text class="f sk" x="246" y="226" fill="#B877D9" opacity="0" style="animation-delay:1.45s">Night Ow7</text>
 <text class="r sk" x="246" y="226" fill="#B877D9" style="animation-delay:1.50s">Night Owl</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:0.80s">E3 74 / #9&lt;</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:0.85s">E% A= 5 *F2</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:0.90s">1+ 95 $ +4*</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:0.95s">11 *F $ 3=0</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.00s">11 E+ 6 *19</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.05s">11 #E 5 4*2</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.10s">11 p4 % 6/*</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.15s">11 pm 6 9&lt;2</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.20s">11 pm 7 E7/</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.25s">11 pm · 2B8</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.30s">11 pm · 507</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.35s">11 pm · &gt;39</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.40s">11 pm · 599</text>
-<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.45s">11 pm · 53/</text>
-<text class="r fv" x="306" y="226" style="animation-delay:1.50s">11 pm · 53%</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:0.80s">66 #2 * EF+</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:0.85s">5% &amp;9 B =$8</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:0.90s">14 2&gt; 6 +AF</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:0.95s">11 5A C 81&amp;</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.00s">11 0= 2 $*A</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.05s">11 A8 / 89%</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.10s">11 p% 1 E6&amp;</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.15s">11 pm = &gt;2C</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.20s">11 pm 9 +09</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.25s">11 pm · #5B</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.30s">11 pm · 238</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.35s">11 pm · 0#9</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.40s">11 pm · 696</text>
+<text class="f fv" x="306" y="226" opacity="0" style="animation-delay:1.45s">11 pm · 60*</text>
+<text class="r fv" x="306" y="226" style="animation-delay:1.50s">11 pm · 60%</text>
 <text class="f sk" x="72" y="242" fill="#FF9830" opacity="0" style="animation-delay:0.80s">949&amp;4 9088+</text>
 <text class="f sk" x="72" y="242" fill="#FF9830" opacity="0" style="animation-delay:0.85s">&amp;6EE9 1*&lt;=+</text>
 <text class="f sk" x="72" y="242" fill="#FF9830" opacity="0" style="animation-delay:0.90s">T+907 6CE/6</text>
