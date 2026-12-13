@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="140" viewBox="0 0 760 140" role="img" aria-labelledby="t d" aria-label="Last 12 months: 61 contributions (+0 since 2026-12-11), 43 commits (+0 since 2026-12-11), 7 pull requests (+0 since 2026-12-11), 0 reviews (+0 since 2026-12-11), 3 issues (+0 since 2026-12-11), 6 followers (+0 since 2026-12-11), 0 stars (+0 since 2026-12-11). Current streak 0 days, longest 3, active 14 of 365 days, 5 public repos, 5 languages. Ship It (share of my public PRs that merged): 80% · 8/10. Night Owl (peak commit hour, Central time): 11 pm · 57%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%.">
-<title id="t">Skye Fugate, last 12 months, 2026-12-12</title>
-<desc id="d">Last 12 months: 61 contributions (+0 since 2026-12-11), 43 commits (+0 since 2026-12-11), 7 pull requests (+0 since 2026-12-11), 0 reviews (+0 since 2026-12-11), 3 issues (+0 since 2026-12-11), 6 followers (+0 since 2026-12-11), 0 stars (+0 since 2026-12-11). Current streak 0 days, longest 3, active 14 of 365 days, 5 public repos, 5 languages. Ship It (share of my public PRs that merged): 80% · 8/10. Night Owl (peak commit hour, Central time): 11 pm · 57%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="140" viewBox="0 0 760 140" role="img" aria-labelledby="t d" aria-label="Last 12 months: 61 contributions (+0 since 2026-12-12), 43 commits (+0 since 2026-12-12), 7 pull requests (+0 since 2026-12-12), 0 reviews (+0 since 2026-12-12), 3 issues (+0 since 2026-12-12), 6 followers (+0 since 2026-12-12), 0 stars (+0 since 2026-12-12). Current streak 0 days, longest 3, active 14 of 365 days, 5 public repos, 5 languages. Ship It (share of my public PRs that merged): 80% · 8/10. Night Owl (peak commit hour, Central time): 11 pm · 57%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%.">
+<title id="t">Skye Fugate, last 12 months, 2026-12-13</title>
+<desc id="d">Last 12 months: 61 contributions (+0 since 2026-12-12), 43 commits (+0 since 2026-12-12), 7 pull requests (+0 since 2026-12-12), 0 reviews (+0 since 2026-12-12), 3 issues (+0 since 2026-12-12), 6 followers (+0 since 2026-12-12), 0 stars (+0 since 2026-12-12). Current streak 0 days, longest 3, active 14 of 365 days, 5 public repos, 5 languages. Ship It (share of my public PRs that merged): 80% · 8/10. Night Owl (peak commit hour, Central time): 11 pm · 57%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%.</desc>
 <defs>
 <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="544" y1="0" x2="740" y2="0"><stop offset="0" stop-color="#5794F2"/><stop offset="0.333333" stop-color="#1F60C4"/><stop offset="0.666667" stop-color="#8F3BB8"/><stop offset="1" stop-color="#C4306A"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5794F2"/><stop offset="0.333333" stop-color="#1F60C4"/><stop offset="0.666667" stop-color="#8F3BB8"/><stop offset="1" stop-color="#C4306A"/></linearGradient>
@@ -41,10 +41,10 @@ text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Libera
 <rect x=".5" y=".5" width="759" height="139" rx="8" fill="none" stroke="#d0d7de"/>
 <line x1="544" x2="740" y1="70.5" y2="70.5" stroke="#d0d7de"/>
 <line x1="20" x2="740" y1="96" y2="96" stroke="#d0d7de" stroke-dasharray="2 3"/>
-<rect class="b" x="544.0" y="61.7" width="2.6" height="8.3" rx="1" fill="url(#bg)" style="animation-delay:0.90s"/>
-<rect class="b" x="547.7" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:0.91s"/>
-<rect class="b" x="551.4" y="67.9" width="2.6" height="2.1" rx="1" fill="url(#bg)" style="animation-delay:0.92s"/>
-<rect class="b" x="555.1" y="55.5" width="2.6" height="14.5" rx="1" fill="url(#bg)" style="animation-delay:0.93s"/>
+<rect class="b" x="544.0" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:0.90s"/>
+<rect class="b" x="547.7" y="67.9" width="2.6" height="2.1" rx="1" fill="url(#bg)" style="animation-delay:0.91s"/>
+<rect class="b" x="551.4" y="55.5" width="2.6" height="14.5" rx="1" fill="url(#bg)" style="animation-delay:0.92s"/>
+<rect class="b" x="555.1" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:0.93s"/>
 <rect class="b" x="558.8" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:0.94s"/>
 <rect class="b" x="562.5" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:0.95s"/>
 <rect class="b" x="566.2" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:0.96s"/>
@@ -65,8 +65,8 @@ text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Libera
 <rect class="b" x="621.7" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.11s"/>
 <rect class="b" x="625.4" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.12s"/>
 <rect class="b" x="629.1" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.13s"/>
-<rect class="b" x="632.8" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.14s"/>
-<rect class="b" x="636.5" y="67.9" width="2.6" height="2.1" rx="1" fill="url(#bg)" style="animation-delay:1.15s"/>
+<rect class="b" x="632.8" y="67.9" width="2.6" height="2.1" rx="1" fill="url(#bg)" style="animation-delay:1.14s"/>
+<rect class="b" x="636.5" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.15s"/>
 <rect class="b" x="640.2" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.16s"/>
 <rect class="b" x="643.8" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.17s"/>
 <rect class="b" x="647.5" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.18s"/>
@@ -79,19 +79,19 @@ text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Libera
 <rect class="b" x="673.4" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.25s"/>
 <rect class="b" x="677.1" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.26s"/>
 <rect class="b" x="680.8" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.27s"/>
-<rect class="b" x="684.5" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.28s"/>
-<rect class="b" x="688.2" y="16.0" width="2.6" height="54.0" rx="1" fill="url(#bg)" style="animation-delay:1.29s"/>
+<rect class="b" x="684.5" y="16.0" width="2.6" height="54.0" rx="1" fill="url(#bg)" style="animation-delay:1.28s"/>
+<rect class="b" x="688.2" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.29s"/>
 <rect class="b" x="691.9" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.30s"/>
 <rect class="b" x="695.6" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.31s"/>
-<rect class="b" x="699.3" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.32s"/>
-<rect class="b" x="703.0" y="67.9" width="2.6" height="2.1" rx="1" fill="url(#bg)" style="animation-delay:1.33s"/>
+<rect class="b" x="699.3" y="67.9" width="2.6" height="2.1" rx="1" fill="url(#bg)" style="animation-delay:1.32s"/>
+<rect class="b" x="703.0" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.33s"/>
 <rect class="b" x="706.7" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.34s"/>
 <rect class="b" x="710.4" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.35s"/>
-<rect class="b" x="714.1" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.36s"/>
-<rect class="b" x="717.8" y="63.8" width="2.6" height="6.2" rx="1" fill="url(#bg)" style="animation-delay:1.37s"/>
-<rect class="b" x="721.5" y="67.9" width="2.6" height="2.1" rx="1" fill="url(#bg)" style="animation-delay:1.38s"/>
-<rect class="b" x="725.2" y="40.9" width="2.6" height="29.1" rx="1" fill="url(#bg)" style="animation-delay:1.39s"/>
-<rect class="b" x="728.9" y="63.8" width="2.6" height="6.2" rx="1" fill="url(#bg)" style="animation-delay:1.40s"/>
+<rect class="b" x="714.1" y="63.8" width="2.6" height="6.2" rx="1" fill="url(#bg)" style="animation-delay:1.36s"/>
+<rect class="b" x="717.8" y="67.9" width="2.6" height="2.1" rx="1" fill="url(#bg)" style="animation-delay:1.37s"/>
+<rect class="b" x="721.5" y="40.9" width="2.6" height="29.1" rx="1" fill="url(#bg)" style="animation-delay:1.38s"/>
+<rect class="b" x="725.2" y="63.8" width="2.6" height="6.2" rx="1" fill="url(#bg)" style="animation-delay:1.39s"/>
+<rect class="b" x="728.9" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.40s"/>
 <rect class="b" x="732.6" y="68.5" width="2.6" height="1.5" rx="1" fill="url(#bg)" style="animation-delay:1.41s"/>
 <rect class="b now" x="736.3" y="68.5" width="2.6" height="1.5" rx="1" fill="#E55400" style="animation-delay:1.42s, 2.60s"/>
 <text class="f lb" x="20" y="26" fill="#1F60C4" opacity="0" style="animation-delay:0.05s">13/=051&lt;</text>
