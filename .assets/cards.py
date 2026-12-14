@@ -189,3 +189,58 @@ def picture(name: str, alt: str, version: str) -> str:
             "</picture>",
         ]
     )
+
+
+def narrow(theme: str) -> str:
+    """Stack the same focus and talk entries on smaller screens."""
+    b = Board(480, 0, theme)
+    t, acc = b.t, b.t["acc"]
+    y = 30
+    b.text("$ show interfaces", 18, y, "c11b", 11, fill=acc[0])
+    for port, status, area, detail, stack in FOCUS:
+        y += 25
+        b.text(port, 18, y, "c11b", 11, fill=acc[1])
+        b.text(status, 65, y, "c11", 11, fill=t["mu"])
+        b.text(area, 115, y, "c11b", 11, fill=t["fg"])
+        y += 16
+        b.text(detail, 115, y, "c11", 11, fill=t["fg"])
+        y += 15
+        b.text(stack, 115, y, "c10", 10, fill=t["mu"])
+    y += 30
+    b.text("$ traceroute talks", 18, y, "c11b", 11, fill=acc[0])
+    for i, (host, title, tags) in enumerate(TALKS):
+        y += 25
+        b.text(str(i + 1), 18, y, "c11", 11, fill=t["mu"])
+        b.text(host, 42, y, "c11b", 11, fill=acc[2])
+        y += 16
+        b.text(title, 42, y, "c11", 11, fill=t["fg"])
+        y += 15
+        b.text(tags, 42, y, "c10", 10, fill=t["mu"])
+    y += 26
+    b.text("*  *  *  request timed out", 42, y, "c11", 11, fill=t["mu"])
+    h = y + 20
+    return "\n".join(
+        [
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{h}" viewBox="0 0 480 {h}" role="img" aria-label="Engineering focus and talks">',
+            b.css(),
+            EXTRA_CSS,
+            f'<rect x=".5" y=".5" width="479" height="{h - 1}" rx="8" fill="{t["bg"]}" stroke="{t["line"]}"/>',
+            *b.body,
+            "</svg>",
+            "",
+        ]
+    )
+
+
+def responsive_picture(alt: str, version: str) -> str:
+    wide = picture("terminal", alt, version)
+    return wide.replace(
+        "<picture>",
+        "\n".join(
+            [
+                "<picture>",
+                f'  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/terminal-narrow-dark.svg?v={version}">',
+                f'  <source media="(max-width: 600px)" srcset="assets/terminal-narrow-light.svg?v={version}">',
+            ]
+        ),
+    )

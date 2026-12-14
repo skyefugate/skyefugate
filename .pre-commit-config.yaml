@@ -40,7 +40,7 @@ repos:
         stages: [pre-commit, pre-push]
       - id: build-runs
         name: graphics still build
-        entry: python3 -c "import ast,sys; ast.parse(open('.assets/build.py').read())"
+        entry: python3 -m unittest discover -s .assets -p test_profile.py
         language: system
         pass_filenames: false
         files: ^\.assets/

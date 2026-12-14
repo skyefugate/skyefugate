@@ -20,6 +20,7 @@ Run:  python3 .assets/check_public.py [paths...]
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import subprocess
@@ -39,29 +40,38 @@ PRIVATE_IP = re.compile(
 
 def private_repo_names() -> list[str]:
     try:
+        identity = subprocess.run(
+            ["gh", "api", "-i", "user"],
+            check=True,
+            capture_output=True,
+            text=True,
+            timeout=60,
+        ).stdout
+        headers, _, body = identity.partition("\n\n")
+        scopes = re.search(r"(?im)^x-oauth-scopes:\s*(.+)$", headers)
+        if not scopes or "repo" not in {s.strip() for s in scopes[1].split(",")}:
+            raise ValueError("Full repository discovery scope required")
+        if json.loads(body)["login"].lower() != USER.lower():
+            raise ValueError("Unexpected GitHub identity")
         out = subprocess.run(
             [
-                "gh",
-                "repo",
-                "list",
-                USER,
-                "--visibility",
-                "private",
-                "--limit",
-                "500",
-                "--json",
-                "name",
+                "gh", "api", "--paginate", "--slurp",
+                "user/repos?visibility=private&affiliation=owner,collaborator,organization_member&per_page=100",
             ],
             check=True,
             capture_output=True,
             text=True,
+            timeout=60,
         ).stdout
-    except (OSError, subprocess.CalledProcessError):
-        print(
-            "check_public: gh unavailable, skipping private repo names", file=sys.stderr
-        )
-        return []
-    return [r["name"] for r in json.loads(out)]
+        pages = json.loads(out)
+        if not isinstance(pages, list) or not all(
+            isinstance(page, list) for page in pages
+        ):
+            raise ValueError("Incomplete discovery")
+        return [r["name"] for page in pages for r in page if r["private"]]
+    except (OSError, subprocess.SubprocessError, ValueError, KeyError, TypeError):
+        raise RuntimeError("Private repository discovery failed; publication blocked") from None
+
 
 
 def local_list() -> tuple[set[str], set[str]]:
@@ -87,8 +97,17 @@ def files(args: list[str]) -> list[Path]:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--ci", action="store_true")
+    parser.add_argument("paths", nargs="*")
+    args = parser.parse_args()
     deny, allow = local_list()
-    words = ({w.lower() for w in private_repo_names() if len(w) >= 4} | deny) - allow
+    try:
+        names = [] if args.ci else private_repo_names()
+    except RuntimeError:
+        print("Private repository discovery failed; publication blocked", file=sys.stderr)
+        return 1
+    words = ({w.lower() for w in names if len(w) >= 4} | deny) - allow
     word_re = (
         re.compile(
             r"(?<![\w-])("
@@ -101,16 +120,16 @@ def main() -> int:
     )
 
     hits = []
-    for path in files(sys.argv[1:]):
+    for path in files(args.paths):
         try:
             text = path.read_text()
         except UnicodeDecodeError:
             continue
         for n, line in enumerate(text.splitlines(), 1):
             if PRIVATE_IP.search(line):
-                hits.append(f"{path.relative_to(ROOT)}:{n}: private IP")
+                hits.append(f"private IP at line {n}")
             if word_re and word_re.search(line):
-                hits.append(f"{path.relative_to(ROOT)}:{n}: private word")
+                hits.append(f"private word at line {n}")
     if hits:
         print(
             "check_public: private data found, not publishing:\n  " + "\n  ".join(hits),
