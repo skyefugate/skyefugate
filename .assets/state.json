@@ -1,24 +1,14 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "values": {
-    "total": 61,
-    "commits": 43,
-    "prs": 7,
+    "total": 58,
+    "commits": 41,
+    "prs": 8,
     "reviews": 0,
     "issues": 3,
     "followers": 6,
     "stars": 0
   },
-  "prev": {
-    "date": "2026-12-12",
-    "values": {
-      "total": 61,
-      "commits": 43,
-      "prs": 7,
-      "reviews": 0,
-      "issues": 3,
-      "followers": 6,
-      "stars": 0
-    }
-  }
+  "prev": null,
+  "scope": "public-v2"
 }

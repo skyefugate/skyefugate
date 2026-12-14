@@ -9,15 +9,15 @@ Mapping topology, measuring blast radius · Speaker @ SecKC & SecDSM
 
 <!-- board:start -->
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/board-narrow-dark.svg?v=20261213">
-  <source media="(max-width: 600px)" srcset="assets/board-narrow-light.svg?v=20261213">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/board-wide-dark.svg?v=20261213">
-  <img src="assets/board-wide-light.svg?v=20261213" alt="Last 12 months: 61 contributions (+0 since 2026-12-12), 43 commits (+0 since 2026-12-12), 7 pull requests (+0 since 2026-12-12), 0 reviews (+0 since 2026-12-12), 3 issues (+0 since 2026-12-12), 6 followers (+0 since 2026-12-12), 0 stars (+0 since 2026-12-12). Current streak 0 days, longest 3, active 14 of 365 days, 5 public repos, 5 languages. Ship It (share of my public PRs that merged): 80% · 8/10. Night Owl (peak commit hour, Central time): 11 pm · 57%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%." width="760">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/board-narrow-dark.svg?v=5e246ec61e2e">
+  <source media="(max-width: 600px)" srcset="assets/board-narrow-light.svg?v=5e246ec61e2e">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/board-wide-dark.svg?v=5e246ec61e2e">
+  <img src="assets/board-wide-light.svg?v=5e246ec61e2e" alt="Public activity (rolling 365 days); followers and stars are current totals: 58 contributions, 41 commits, 8 pull requests, 0 reviews, 3 issues, 6 followers, 0 stars. Current streak 1 day, longest 3, active 14 of 365 days, 5 owned public non-fork repos, 5 languages. Ship It (share of public PRs opened in the window that merged): 88% · 7/8. Night Owl (peak commit hour, Central time): 11 pm · 60%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 68%, HTML 10%, CSS 9%, Shell 7%, JavaScript 6%." width="760">
 </picture>
 <!-- board:end -->
 
 <!-- freshness:start -->
-Public telemetry refreshes daily. Activity: rolling 365 days. Followers, stars, repositories and languages: current public inventory.
+Public telemetry refreshed 2026-12-14 UTC.
 <!-- freshness:end -->
 
 </div>
@@ -28,8 +28,10 @@ Public telemetry refreshes daily. Activity: rolling 365 days. Followers, stars, 
 
 <!-- terminal:start -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg?v=20261213">
-  <img src="assets/terminal-light.svg?v=20261213" alt="What I work on (show interfaces) and my talks at SecDSM Dec 2025 and SecKC Sep 2026 (traceroute)" width="760">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/terminal-narrow-dark.svg?v=4a3cf7c009f8">
+  <source media="(max-width: 600px)" srcset="assets/terminal-narrow-light.svg?v=4a3cf7c009f8">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg?v=4a3cf7c009f8">
+  <img src="assets/terminal-light.svg?v=4a3cf7c009f8" alt="What I work on (show interfaces) and my talks at SecDSM Dec 2025 and SecKC Sep 2026 (traceroute)" width="760">
 </picture>
 <!-- terminal:end -->
 
