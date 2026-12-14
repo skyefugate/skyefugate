@@ -1,0 +1,75 @@
+name: Profile previews
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-previews-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      artifact-url: ${{ steps.upload.outputs.artifact-url }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Render every variation
+        run: |
+          python3 -m unittest discover -s .assets
+          python3 .assets/preview.py "${RUNNER_TEMP}/profile-previews"
+      - name: Public-only check
+        run: |
+          find "${RUNNER_TEMP}/profile-previews" -type f -print0 | xargs -0 python3 .assets/check_public.py --ci
+      - name: Upload gallery
+        id: upload
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: profile-previews
+          path: ${{ runner.temp }}/profile-previews
+          retention-days: 14
+          if-no-files-found: error
+      - name: Preview summary
+        env:
+          ARTIFACT_URL: ${{ steps.upload.outputs.artifact-url }}
+        run: |
+          {
+            echo '## Profile previews :)'
+            echo '[Download the gallery]('"$ARTIFACT_URL"') and open index.html.'
+            echo 'Default, fall, winter, summer, Halloween; light/dark and wide/narrow.'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  comment:
+    needs: preview
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Link the gallery in the PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          ARTIFACT_URL: ${{ needs.preview.outputs.artifact-url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          marker='<!-- profile-previews -->'
+          body="$(printf '%s\n## profile previews :)\n\n[download the gallery](%s), unzip, and open index.html!\n\nall five seasons · light/dark · wide/narrow\n\ncommit: %s' "$marker" "$ARTIFACT_URL" "$HEAD_SHA")"
+          id=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- profile-previews -->"))) | .id' | head -n 1)
+          if [ -n "$id" ]; then
+            gh api --method PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -f body="$body" >/dev/null
+          else
+            gh api --method POST "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -f body="$body" >/dev/null
+          fi
