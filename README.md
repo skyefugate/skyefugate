@@ -1,6 +1,8 @@
 <div align="center">
 
+<!-- banner:start -->
 <img src="assets/banner.svg" alt="Skye Fugate" width="760">
+<!-- banner:end -->
 
 **Network engineer who talks to AI**
 Mapping topology, measuring blast radius · Speaker @ SecKC & SecDSM

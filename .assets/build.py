@@ -19,6 +19,7 @@ from pathlib import Path
 import board
 import cards
 import public_data
+import seasonal
 
 OUT = Path(__file__).resolve().parent.parent / "assets"
 
@@ -67,7 +68,12 @@ def text_width(text: str, cw: int) -> int:
     return sum(cw * 3 if c == " " else cw * 6 for c in text) - cw
 
 
-def banner() -> str:
+def banner(today=None, theme="auto") -> str:
+    today = today or datetime.now(timezone.utc).date()
+    selected = (
+        seasonal.pick_theme(today) if theme == "auto" else seasonal.by_name(theme)
+    )
+    accents = seasonal.render(selected)
     W, H, cw, ch, name = 760, 200, 10, 17, "SKYE FUGATE"
     x0 = (W - text_width(name, cw)) / 2
     y0 = 30
@@ -93,6 +99,7 @@ def banner() -> str:
   @keyframes sweep {{ from {{ transform: translateX(-200px); }} to {{ transform: translateX({W}px); }} }}
   @media (prefers-color-scheme: dark) {{ .s {{ fill: #9198a1; }} }}
   @media (prefers-reduced-motion: reduce) {{ .p, .sweep {{ animation: none; opacity: 0; }} }}
+{seasonal.CSS if accents else ''}
 </style>
 <path d="M52 70 C 200 150, 560 20, 708 120" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-dasharray="4 6" opacity=".5"/>
 {pulses}
@@ -100,6 +107,7 @@ def banner() -> str:
 <g fill="url(#g)" shape-rendering="crispEdges">{wordmark(name, x0, y0, cw, ch)}</g>
 <g clip-path="url(#word)"><rect class="sweep" x="0" y="0" width="160" height="{H}" fill="url(#shine)"/></g>
 <text class="s" x="{W / 2}" y="{H - 34}" text-anchor="middle">─── NETWORK · CLOUD · AI ───</text>
+{accents}
 </svg>
 """
 
@@ -124,6 +132,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--fixture", action="store_true")
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--theme", default="auto", help="Seasonal banner override")
     args = parser.parse_args()
     if args.fixture:
         if not args.output:
@@ -142,12 +151,12 @@ def main():
     elif args.output:
         parser.error("--output is supported with --fixture only")
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "banner.svg").write_text(banner())
+    today = datetime.now(timezone.utc).date()
+    (OUT / "banner.svg").write_text(banner(today, args.theme))
     for theme in ("dark", "light"):
         (OUT / f"terminal-{theme}.svg").write_text(cards.terminal(theme))
         (OUT / f"terminal-narrow-{theme}.svg").write_text(cards.narrow(theme))
 
-    today = datetime.now(timezone.utc).date()
     if args.fixture:
         from test_board import DATA
 
@@ -182,6 +191,10 @@ def main():
             digest.update(path.read_bytes())
         return digest.hexdigest()[:12]
 
+    update_readme(
+        f'<img src="assets/banner.svg?v={version("banner.svg")}" alt="Skye Fugate" width="760">',
+        "banner",
+    )
     v = version("terminal-*.svg")
     update_readme(
         cards.responsive_picture(
