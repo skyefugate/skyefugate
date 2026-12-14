@@ -3,18 +3,20 @@ name: Refresh profile graphics
 on:
   schedule:
     - cron: "0 0 * * *" # daily, 00:00 UTC
+  push:
+    branches: [profile, main]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: refresh
+  group: refresh-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/profile'
+    if: github.ref == 'refs/heads/profile' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -50,4 +52,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets README.md .assets/state.json
           git commit -m "Refresh profile graphics"
-          git push origin HEAD:profile
+          git push origin "HEAD:${GITHUB_REF_NAME}"
