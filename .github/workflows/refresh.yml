@@ -2,27 +2,30 @@ name: Refresh profile graphics
 
 on:
   schedule:
-    - cron: "17 6 * * *" # daily, 06:17 UTC
+    - cron: "0 0 * * *" # daily, 00:00 UTC
+  push:
+    branches: [profile, main]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: refresh
+  group: refresh-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/profile' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
       # Built-in token: public data only, no secret to manage.
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
 
@@ -35,11 +38,13 @@ jobs:
       # Private repo names are checked by the local pre-commit hook; this token
       # cannot see them, so here the check covers IPs only.
       - name: Opsec check
-        run: python3 .assets/check_public.py
+        run: |
+          git add assets README.md .assets/state.json
+          python3 .assets/check_public.py --ci
 
       - name: Commit if changed
         run: |
-          if git diff --quiet -- assets README.md .assets/state.json; then
+          if git diff --cached --quiet; then
             echo "No changes."
             exit 0
           fi

@@ -391,7 +391,11 @@ def superlatives(d: dict, room: int) -> list[tuple[str, list[tuple[str, str]], s
     def named(name, suffix):
         return trunc(name, room - len(suffix)) + suffix
 
-    add("Ship It", pct(d["merged"]), "share of my public PRs that merged")
+    add(
+        "Ship It",
+        pct(d["merged"]),
+        "share of public PRs opened in the window that merged",
+    )
     mm = d.get("merge_mins")
     add(
         "Merge Speed",
@@ -401,7 +405,9 @@ def superlatives(d: dict, room: int) -> list[tuple[str, list[tuple[str, str]], s
     rk = d.get("review_karma")
     add("Review Karma", f"{rk} merged" if rk else None, "PRs I reviewed that merged")
     add(
-        "Actually Done", pct(d["issues_closed"]), "share of my public issues now closed"
+        "Actually Done",
+        pct(d["issues_closed"]),
+        "share of public issues opened in the window now closed",
     )
     ft = d.get("field_trips")
     add(
@@ -418,13 +424,13 @@ def superlatives(d: dict, room: int) -> list[tuple[str, list[tuple[str, str]], s
     add(
         "Tab Hoarder",
         f"{d['repos_touched']} repos",
-        "distinct repos committed to this year",
+        "distinct public repos committed to in 365 days",
     )
     sq = d.get("side_quest") or []
     add(
         "Side Quest",
         f"+{len(sq)} \u00b7 {sq[0]}" if sq else None,
-        "languages new this year",
+        "languages in repos first seen in the window",
     )
     best = d.get("best")
     add(
@@ -509,10 +515,10 @@ def summary(d: dict, dl: dict, base: dict | None) -> str:
         f"{d['stars']} stars{chg('stars')}",
     ]
     s = (
-        f"Last 12 months: {', '.join(parts)}. "
+        f"Public activity (rolling 365 days); followers and stars are current totals: {', '.join(parts)}. "
         f"Current streak {d['streak']} day{'s' if d['streak'] != 1 else ''}, "
         f"longest {d['longest']}, active {d['active']} of 365 days, "
-        f"{d['repos']} public repos, {d['lang_count']} languages."
+        f"{d['repos']} owned public non-fork repos, {d['lang_count']} languages."
     )
     for name, segs, meaning in superlatives(d, 40):
         if name not in FEATURED and meaning != CHRONO:
@@ -628,7 +634,7 @@ def render(d: dict, dl: dict, base: dict | None, wide: bool, theme: str) -> str:
         for i, c in enumerate(g)
     )
     desc = summary(d, dl, base)
-    title = f"Skye Fugate, last 12 months, {d['today']}"
+    title = f"Skye Fugate, public activity, rolling 365 days, {d['today']}"
     return "\n".join(
         [
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d" aria-label="{escape(desc)}">',
