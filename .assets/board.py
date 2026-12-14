@@ -391,7 +391,11 @@ def superlatives(d: dict, room: int) -> list[tuple[str, list[tuple[str, str]], s
     def named(name, suffix):
         return trunc(name, room - len(suffix)) + suffix
 
-    add("Ship It", pct(d["merged"]), "share of public PRs opened in the window that merged")
+    add(
+        "Ship It",
+        pct(d["merged"]),
+        "share of public PRs opened in the window that merged",
+    )
     mm = d.get("merge_mins")
     add(
         "Merge Speed",
@@ -401,7 +405,9 @@ def superlatives(d: dict, room: int) -> list[tuple[str, list[tuple[str, str]], s
     rk = d.get("review_karma")
     add("Review Karma", f"{rk} merged" if rk else None, "PRs I reviewed that merged")
     add(
-        "Actually Done", pct(d["issues_closed"]), "share of public issues opened in the window now closed"
+        "Actually Done",
+        pct(d["issues_closed"]),
+        "share of public issues opened in the window now closed",
     )
     ft = d.get("field_trips")
     add(

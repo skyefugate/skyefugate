@@ -31,4 +31,6 @@ class ProfileTests(unittest.TestCase):
         for theme in ("dark", "light"):
             root = ET.fromstring(cards.narrow(theme))
             self.assertEqual(root.get("width"), "480")
-        self.assertIn("terminal-narrow-dark.svg", cards.responsive_picture("talks", "x"))
+        self.assertIn(
+            "terminal-narrow-dark.svg", cards.responsive_picture("talks", "x")
+        )

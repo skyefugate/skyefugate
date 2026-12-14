@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Skye Fugate" width="760">
 
-**Network engineer who talks to AI**  
+**Network engineer who talks to AI**
 Mapping topology, measuring blast radius · Speaker @ SecKC & SecDSM
 
 [Website](https://skye.fugate.dev) · [SecKC](https://github.com/SecKC) · South of North

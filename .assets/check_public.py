@@ -55,7 +55,10 @@ def private_repo_names() -> list[str]:
             raise ValueError("Unexpected GitHub identity")
         out = subprocess.run(
             [
-                "gh", "api", "--paginate", "--slurp",
+                "gh",
+                "api",
+                "--paginate",
+                "--slurp",
                 "user/repos?visibility=private&affiliation=owner,collaborator,organization_member&per_page=100",
             ],
             check=True,
@@ -70,8 +73,9 @@ def private_repo_names() -> list[str]:
             raise ValueError("Incomplete discovery")
         return [r["name"] for page in pages for r in page if r["private"]]
     except (OSError, subprocess.SubprocessError, ValueError, KeyError, TypeError):
-        raise RuntimeError("Private repository discovery failed; publication blocked") from None
-
+        raise RuntimeError(
+            "Private repository discovery failed; publication blocked"
+        ) from None
 
 
 def local_list() -> tuple[set[str], set[str]]:
@@ -105,7 +109,9 @@ def main() -> int:
     try:
         names = [] if args.ci else private_repo_names()
     except RuntimeError:
-        print("Private repository discovery failed; publication blocked", file=sys.stderr)
+        print(
+            "Private repository discovery failed; publication blocked", file=sys.stderr
+        )
         return 1
     words = ({w.lower() for w in names if len(w) >= 4} | deny) - allow
     word_re = (

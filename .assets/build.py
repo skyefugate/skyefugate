@@ -166,8 +166,16 @@ def main():
                 board.render(data, dl, base, size == "wide", theme)
             )
     STATE.write_text(
-        json.dumps({**board.next_state(state, data["today"], values), "scope": public_data.SCOPE}, indent=2) + "\n"
+        json.dumps(
+            {
+                **board.next_state(state, data["today"], values),
+                "scope": public_data.SCOPE,
+            },
+            indent=2,
+        )
+        + "\n"
     )
+
     def version(pattern):
         digest = hashlib.sha256()
         for path in sorted(OUT.glob(pattern)):
@@ -182,9 +190,7 @@ def main():
         ),
         "terminal",
     )
-    update_readme(
-        board.picture(version("board-*.svg"), board.summary(data, dl, base))
-    )
+    update_readme(board.picture(version("board-*.svg"), board.summary(data, dl, base)))
     update_readme(f"Public telemetry refreshed {data['today']} UTC.", "freshness")
     for path in OUT.glob("*.svg"):
         ET.parse(path)

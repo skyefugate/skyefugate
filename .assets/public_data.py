@@ -90,15 +90,27 @@ def commit_events(start, end):
         if public(repo):
             for n in g["contributions"]["nodes"]:
                 if n and not n["isRestricted"]:
-                    yield "commits", repo["nameWithOwner"], n["occurredAt"][:10], n["commitCount"], {}
+                    yield (
+                        "commits",
+                        repo["nameWithOwner"],
+                        n["occurredAt"][:10],
+                        n["commitCount"],
+                        {},
+                    )
 
 
 def events(start, end):
     yield from commit_events(start, end)
     fields = {
-        "prs": ("pullRequestContributions", "pullRequest{repository{" + REPO + "} createdAt mergedAt}"),
+        "prs": (
+            "pullRequestContributions",
+            "pullRequest{repository{" + REPO + "} createdAt mergedAt}",
+        ),
         "issues": ("issueContributions", "issue{repository{" + REPO + "} closed}"),
-        "reviews": ("pullRequestReviewContributions", "pullRequest{repository{" + REPO + "} mergedAt author{login}}"),
+        "reviews": (
+            "pullRequestReviewContributions",
+            "pullRequest{repository{" + REPO + "} mergedAt author{login}}",
+        ),
         "created": ("repositoryContributions", "repository{" + REPO + "}"),
     }
     for kind, (field, selection) in fields.items():
@@ -112,8 +124,11 @@ def events(start, end):
             + PAGE
             + "}}}}"
         )
+
         def request(cursor):
-            return gql(q, **bounds(start, end), cursor=cursor)["user"]["contributionsCollection"][field]
+            return gql(q, **bounds(start, end), cursor=cursor)["user"][
+                "contributionsCollection"
+            ][field]
 
         for n in pages(request):
             if n["isRestricted"]:
@@ -132,7 +147,9 @@ def repos():
         + PAGE
         + "}}}"
     )
-    for r in pages(lambda cursor: gql(q, login=USER, cursor=cursor)["user"]["repositories"]):
+    for r in pages(
+        lambda cursor: gql(q, login=USER, cursor=cursor)["user"]["repositories"]
+    ):
         if public(r):
             yield r
 
@@ -140,10 +157,9 @@ def repos():
 def languages(repo):
     q = (
         "query($id:ID!,$cursor:String){node(id:$id){... on Repository{visibility "
-        "languages(first:100,after:$cursor){edges{size node{name}} "
-        + PAGE
-        + "}}}}"
+        "languages(first:100,after:$cursor){edges{size node{name}} " + PAGE + "}}}}"
     )
+
     def request(cursor):
         node = gql(q, id=repo["id"], cursor=cursor)["node"]
         if not public(node):
@@ -165,8 +181,15 @@ def history(repo, user_id, since):
         + PAGE
         + "}}}}}}}"
     )
+
     def request(cursor):
-        node = gql(q, id=repo["id"], author=user_id, since=since.isoformat() + "T00:00:00Z", cursor=cursor)["node"]
+        node = gql(
+            q,
+            id=repo["id"],
+            author=user_id,
+            since=since.isoformat() + "T00:00:00Z",
+            cursor=cursor,
+        )["node"]
         if not public(node):
             raise RuntimeError("Repository visibility changed")
         return node["defaultBranchRef"]["target"]["history"]
@@ -196,11 +219,19 @@ def fetch(today):
         elif kind == "prs" and item.get("mergedAt"):
             merged += 1
             merge_times.append(
-                (datetime.fromisoformat(item["mergedAt"]) - datetime.fromisoformat(item["createdAt"])).total_seconds() / 60
+                (
+                    datetime.fromisoformat(item["mergedAt"])
+                    - datetime.fromisoformat(item["createdAt"])
+                ).total_seconds()
+                / 60
             )
         elif kind == "issues" and item.get("closed"):
             closed += 1
-        elif kind == "reviews" and item.get("mergedAt") and (item.get("author") or {}).get("login") != USER:
+        elif (
+            kind == "reviews"
+            and item.get("mergedAt")
+            and (item.get("author") or {}).get("login") != USER
+        ):
             karma += 1
     dates = [start + timedelta(days=i) for i in range(365)]
     dated = [(d.isoformat(), daily[d.isoformat()]) for d in dates]
@@ -219,7 +250,9 @@ def fetch(today):
             if ((c.get("author") or {}).get("user") or {}).get("login") != USER:
                 continue
             at = datetime.fromisoformat(c["authoredDate"])
-            commit_days[repo["nameWithOwner"].split("/", 1)[1]].append(at.date().isoformat())
+            commit_days[repo["nameWithOwner"].split("/", 1)[1]].append(
+                at.date().isoformat()
+            )
             if start <= at.date() <= today:
                 hours.append(at.astimezone(ZoneInfo("America/Chicago")).hour)
                 added += c["additions"]
@@ -229,24 +262,47 @@ def fetch(today):
     if len(langs) > 6:
         top = top[:5] + [("Other", sum(langs.values()) - sum(n for _, n in top[:5]))]
     denom = sum(langs.values()) or 1
-    external = {r: n for r, n in by_repo.items() if not r.lower().startswith(USER.lower() + "/")}
+    external = {
+        r: n for r, n in by_repo.items() if not r.lower().startswith(USER.lower() + "/")
+    }
     busiest = recent.most_common(1)
     joined = datetime.fromisoformat(user["createdAt"]).date()
     return dict(
-        today=today.isoformat(), total=sum(days), commits=counts["commits"],
-        prs=counts["prs"], reviews=counts["reviews"], issues=counts["issues"],
-        repos_touched=len(commit_repos), followers=user["followers"]["totalCount"],
-        stars=sum(r["stargazerCount"] for r in owned), repos=len(owned), lang_count=len(langs),
-        streak=board.streak(days), longest=board.longest_streak(days), active=board.active_days(days),
-        best=board.best_day(dated), weekdays=board.weekday_split([((d.weekday() + 1) % 7, n) for d, (_, n) in zip(dates, dated)]),
-        chrono=board.chronotype(hours), lines=(added, removed) if n_commits else None,
+        today=today.isoformat(),
+        total=sum(days),
+        commits=counts["commits"],
+        prs=counts["prs"],
+        reviews=counts["reviews"],
+        issues=counts["issues"],
+        repos_touched=len(commit_repos),
+        followers=user["followers"]["totalCount"],
+        stars=sum(r["stargazerCount"] for r in owned),
+        repos=len(owned),
+        lang_count=len(langs),
+        streak=board.streak(days),
+        longest=board.longest_streak(days),
+        active=board.active_days(days),
+        best=board.best_day(dated),
+        weekdays=board.weekday_split(
+            [((d.weekday() + 1) % 7, n) for d, (_, n) in zip(dates, dated)]
+        ),
+        chrono=board.chronotype(hours),
+        lines=(added, removed) if n_commits else None,
         avg_commit=(added + removed) / n_commits if n_commits else None,
-        since=joined.year, years=(today - joined).days // 365, weeks=list(weekmap.values()),
+        since=joined.year,
+        years=(today - joined).days // 365,
+        weeks=list(weekmap.values()),
         busiest=(busiest[0][0].split("/", 1)[1], busiest[0][1]) if busiest else None,
-        langs=[(k, v / denom * 100) for k, v in top], merged=(merged, counts["prs"]),
-        merge_mins=board.median(merge_times), issues_closed=(closed, counts["issues"]),
-        review_karma=karma, field_trips=(sum(external.values()), len(external)), team_player=None,
-        longest_break=board.longest_break(days), comeback=board.comeback(list(weekmap.values())),
-        peak_month=board.peak_month(dated), necro=board.necromancer(commit_days, today.isoformat()),
+        langs=[(k, v / denom * 100) for k, v in top],
+        merged=(merged, counts["prs"]),
+        merge_mins=board.median(merge_times),
+        issues_closed=(closed, counts["issues"]),
+        review_karma=karma,
+        field_trips=(sum(external.values()), len(external)),
+        team_player=None,
+        longest_break=board.longest_break(days),
+        comeback=board.comeback(list(weekmap.values())),
+        peak_month=board.peak_month(dated),
+        necro=board.necromancer(commit_days, today.isoformat()),
         side_quest=board.new_languages(repo_langs, start.isoformat()),
     )
