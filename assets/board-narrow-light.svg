@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="268" viewBox="0 0 480 268" role="img" aria-labelledby="t d" aria-label="Public activity (rolling 365 days); followers and stars are current totals: 62 contributions, 43 commits, 10 pull requests, 0 reviews, 3 issues, 6 followers, 0 stars. Current streak 1 day, longest 3, active 14 of 365 days, 5 owned public non-fork repos, 5 languages. Ship It (share of public PRs opened in the window that merged): 90% · 9/10. Night Owl (peak commit hour, Central time): 1 am · 59%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 72%, HTML 8%, CSS 8%, Shell 6%, JavaScript 5%.">
-<title id="t">Skye Fugate, public activity, rolling 365 days, 2026-12-14</title>
-<desc id="d">Public activity (rolling 365 days); followers and stars are current totals: 62 contributions, 43 commits, 10 pull requests, 0 reviews, 3 issues, 6 followers, 0 stars. Current streak 1 day, longest 3, active 14 of 365 days, 5 owned public non-fork repos, 5 languages. Ship It (share of public PRs opened in the window that merged): 90% · 9/10. Night Owl (peak commit hour, Central time): 1 am · 59%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 72%, HTML 8%, CSS 8%, Shell 6%, JavaScript 5%.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="268" viewBox="0 0 480 268" role="img" aria-labelledby="t d" aria-label="Public activity (rolling 365 days); followers and stars are current totals: 62 contributions (+0 since 2026-12-14), 43 commits (+0 since 2026-12-14), 10 pull requests (+0 since 2026-12-14), 0 reviews (+0 since 2026-12-14), 3 issues (+0 since 2026-12-14), 6 followers (+0 since 2026-12-14), 0 stars (+0 since 2026-12-14). Current streak 1 day, longest 3, active 14 of 365 days, 5 owned public non-fork repos, 5 languages. Ship It (share of public PRs opened in the window that merged): 90% · 9/10. Night Owl (peak commit hour, Central time): 1 am · 59%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 72%, HTML 8%, CSS 8%, Shell 6%, JavaScript 5%.">
+<title id="t">Skye Fugate, public activity, rolling 365 days, 2026-12-15</title>
+<desc id="d">Public activity (rolling 365 days); followers and stars are current totals: 62 contributions (+0 since 2026-12-14), 43 commits (+0 since 2026-12-14), 10 pull requests (+0 since 2026-12-14), 0 reviews (+0 since 2026-12-14), 3 issues (+0 since 2026-12-14), 6 followers (+0 since 2026-12-14), 0 stars (+0 since 2026-12-14). Current streak 1 day, longest 3, active 14 of 365 days, 5 owned public non-fork repos, 5 languages. Ship It (share of public PRs opened in the window that merged): 90% · 9/10. Night Owl (peak commit hour, Central time): 1 am · 59%. Touch Grass (longest stretch with no contributions): 151d off. Redemption Arc (biggest week after a quiet spell): 26 after 13w off. Languages: Python 72%, HTML 8%, CSS 8%, Shell 6%, JavaScript 5%.</desc>
 <defs>
 <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="460" y2="0"><stop offset="0" stop-color="#5794F2"/><stop offset="0.333333" stop-color="#1F60C4"/><stop offset="0.666667" stop-color="#8F3BB8"/><stop offset="1" stop-color="#C4306A"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5794F2"/><stop offset="0.333333" stop-color="#1F60C4"/><stop offset="0.666667" stop-color="#8F3BB8"/><stop offset="1" stop-color="#C4306A"/></linearGradient>
@@ -124,426 +124,531 @@ text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Libera
 <text class="f v" x="20" y="46" opacity="0" style="animation-delay:0.68s">6+</text>
 <text class="f v" x="20" y="46" opacity="0" style="animation-delay:0.73s">62</text>
 <text class="r v" x="20" y="46" style="animation-delay:0.78s">62</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.10s">+#+&amp;E&lt;1</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.15s">4&gt;062A=</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.20s">C0BAB#C</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.25s">C2A/67&amp;</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.30s">CO2&amp;CF4</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.35s">COA2&gt;#7</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.40s">COM$+E/</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.45s">COM2=1%</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.50s">COMM0%2</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.55s">COMM*22</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.60s">COMMI&amp;#</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.65s">COMMI2%</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.70s">COMMITC</text>
-<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.75s">COMMIT2</text>
-<text class="r lb" x="130" y="26" fill="#8F3BB8" style="animation-delay:0.80s">COMMITS</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.12s">E=</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.17s">&lt;E</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.23s">&gt;C</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.28s">BA</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.33s">D#</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.38s">3/</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.43s">48</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.48s">4*</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.53s">41</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.57s">46</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.62s">4=</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.68s">45</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.73s">42</text>
-<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.78s">43</text>
-<text class="r v" x="130" y="46" style="animation-delay:0.83s">43</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.15s">$FB</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.20s">C3&gt;</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.25s">02E</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.30s">77D</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.35s">+8B</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.40s">P%=</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.45s">P+1</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.50s">P%/</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.55s">PD/</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.60s">P7/</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.65s">PR5</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.70s">PR&gt;</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.75s">PRA</text>
-<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.80s">PR9</text>
-<text class="r lb" x="240" y="26" fill="#C4580E" style="animation-delay:0.85s">PRS</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.17s">$9</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.22s">+7</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.28s">32</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.33s">B4</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.38s">%1</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.42s">ED</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.48s">=8</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.53s">1=</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.57s">1C</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.62s">1&amp;</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.68s">12</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.73s">1=</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.78s">1&lt;</text>
-<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.82s">1$</text>
-<text class="r v" x="240" y="46" style="animation-delay:0.88s">10</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.20s">13/3/E3</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.25s">*4B$F%&lt;</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.30s">R%*##$&amp;</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.35s">R9FC3%B</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.40s">RE#95A#</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.45s">RE6&gt;DDF</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.50s">REV=&gt;&amp;%</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.55s">REV4%7%</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.60s">REVIB$&lt;</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.65s">REVI71*</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.70s">REVIEAA</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.75s">REVIE#D</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.80s">REVIEW+</text>
-<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.85s">REVIEW7</text>
-<text class="r lb" x="350" y="26" fill="#0B7FA8" style="animation-delay:0.90s">REVIEWS</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.23s">B</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.28s">2</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.33s">8</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.38s">B</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.43s">6</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.48s">2</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.53s">3</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.58s">0</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.62s">7</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.68s">C</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.73s">6</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.78s">8</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.83s">1</text>
-<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.88s">D</text>
-<text class="r v" x="350" y="46" style="animation-delay:0.93s">0</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.25s">&amp;%35#=</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.30s">4/&amp;02C</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.35s">*C2&gt;DA</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.40s">I4E5B9</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.45s">I7+8*%</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.50s">IS0=6D</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.55s">ISF4#+</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.60s">ISSE&lt;4</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.65s">ISS15B</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.70s">ISS16+</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.75s">ISSU+&gt;</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.80s">ISSU1+</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.85s">ISSUE5</text>
-<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.90s">ISSUEB</text>
-<text class="r lb" x="20" y="66" fill="#C4306A" style="animation-delay:0.95s">ISSUES</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.28s">E</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.33s">&amp;</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.38s">8</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.43s">/</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.48s">7</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.53s">1</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.58s">&lt;</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.62s">8</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.68s">5</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.73s">E</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.78s">#</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.83s">=</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.88s">&amp;</text>
-<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.93s">1</text>
-<text class="r v" x="20" y="86" style="animation-delay:0.98s">3</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.30s">C257=9&lt;/A</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.35s">BB5/1&gt;#F3</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.40s">F7&amp;7%$79&gt;</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.45s">F8&lt;45&amp;BE4</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.50s">FOF=63711</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.55s">FOL38%/B1</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.60s">FOLB3E*57</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.65s">FOLL2F%7$</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.70s">FOLLOCE&lt;B</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.75s">FOLLOA0F$</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.80s">FOLLOW&lt;&amp;#</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.85s">FOLLOWE0#</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.90s">FOLLOWE33</text>
-<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.95s">FOLLOWER*</text>
-<text class="r lb" x="130" y="66" fill="#9A6700" style="animation-delay:1.00s">FOLLOWERS</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.33s">C</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.38s">2</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.43s">%</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.48s">B</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.53s">D</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.57s">4</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.62s">3</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.68s">=</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.73s">*</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.78s">D</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.82s">E</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.88s">F</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.93s">3</text>
-<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.98s">&lt;</text>
-<text class="r v" x="130" y="86" style="animation-delay:1.03s">6</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.35s">*363%*</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.40s">C1E5*5</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.45s">F547&amp;1</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.50s">SB/EC#</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.55s">S+&gt;AF*</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.60s">ST/&amp;E3</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.65s">ST/&lt;A%</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.70s">STR&amp;50</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.75s">STRAD1</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.80s">STR+#9</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.85s">STRE67</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.90s">STRE$+</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.95s">STREA=</text>
-<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:1.00s">STREA3</text>
-<text class="r lb" x="240" y="66" fill="#1F60C4" style="animation-delay:1.05s">STREAK</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.38s">E6</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.42s">+%</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.47s">C3</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.53s">EA</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.57s">+%</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.62s">&amp;1</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.68s">02</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.73s">1#</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.78s">1$</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.82s">1=</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.88s">1&amp;</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.93s">1F</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.98s">1F</text>
-<text class="f v" x="240" y="86" opacity="0" style="animation-delay:1.02s">1D</text>
-<text class="r v" x="240" y="86" style="animation-delay:1.08s">1d</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.40s">**3 2</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.45s">A67 8</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.50s">15B %</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.55s">m22 B</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.60s">m0% C</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.65s">mC# 0</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.70s">ma# 3</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.75s">ma7 $</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.80s">maB *</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.85s">max 7</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.90s">max +</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.95s">max 6</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:1.00s">max %</text>
-<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:1.05s">max =</text>
-<text class="r n" x="266.6" y="86" style="animation-delay:1.10s">max 3</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.42s">/1&amp;ED7</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.47s">879+C4</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.53s">1049BE</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.57s">A5&gt;+8#</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.62s">AC840=</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.68s">AC%&gt;*1</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.73s">ACAE3%</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.78s">ACT$F&amp;</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.82s">ACTC48</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.88s">ACT&lt;8D</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.93s">ACTI4*</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.98s">ACTIB/</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:1.03s">ACTIV1</text>
-<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:1.07s">ACTIV&lt;</text>
-<text class="r lb" x="350" y="66" fill="#8F3BB8" style="animation-delay:1.12s">ACTIVE</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.45s">E85D49</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.50s">1B$0%=</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.55s">B500A=</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.60s">1$F*26</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.65s">1*#C2$</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.70s">14#B#5</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.75s">144*26</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.80s">14//+#</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.85s">14/*16</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.90s">14/&gt;=$</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.95s">14/306</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:1.00s">14/38+</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:1.05s">14/36*</text>
-<text class="f v" x="350" y="86" opacity="0" style="animation-delay:1.10s">14/36=</text>
-<text class="r v" x="350" y="86" style="animation-delay:1.15s">14/365</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.48s">EFA41</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.53s">D+*EC</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.58s">F&amp;&lt;7%</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.62s">S#4&gt;3</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.68s">S%534</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.73s">S*&lt;&gt;2</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.78s">ST3B9</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.83s">ST&amp;#%</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.88s">ST#80</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.93s">STAC2</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.98s">STA4$</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:1.03s">STA&lt;$</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:1.08s">STAR6</text>
-<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:1.12s">STAR%</text>
-<text class="r lb" x="20" y="106" fill="#C4580E" style="animation-delay:1.18s">STARS</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.50s">B</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.55s">2</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.60s">8</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.10s">/%</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.15s">A%</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.20s">5/</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.25s">7=</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.30s">E&gt;</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.35s">EF</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.40s">C0</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.45s">±#</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.50s">±$</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.55s">±9</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.60s">±3</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.65s">±=</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.70s">±*</text>
+<text class="f d mu" x="46.6" y="46" opacity="0" style="animation-delay:0.75s">±0</text>
+<text class="r d mu" x="46.6" y="46" style="animation-delay:0.80s">±0</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.12s">+#+&amp;E&lt;1</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.17s">4&gt;062A=</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.23s">C0BAB#C</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.28s">C2A/67&amp;</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.33s">CO2&amp;CF4</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.38s">COA2&gt;#7</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.43s">COM$+E/</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.48s">COM2=1%</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.53s">COMM0%2</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.57s">COMM*22</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.62s">COMMI&amp;#</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.68s">COMMI2%</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.73s">COMMITC</text>
+<text class="f lb" x="130" y="26" fill="#8F3BB8" opacity="0" style="animation-delay:0.78s">COMMIT2</text>
+<text class="r lb" x="130" y="26" fill="#8F3BB8" style="animation-delay:0.83s">COMMITS</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.15s">E=</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.20s">&lt;E</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.25s">&gt;C</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.30s">BA</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.35s">D#</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.40s">3/</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.45s">48</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.50s">4*</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.55s">41</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.60s">46</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.65s">4=</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.70s">45</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.75s">42</text>
+<text class="f v" x="130" y="46" opacity="0" style="animation-delay:0.80s">43</text>
+<text class="r v" x="130" y="46" style="animation-delay:0.85s">43</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.17s">/%</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.22s">A%</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.28s">5/</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.33s">7=</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.38s">E&gt;</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.42s">EF</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.48s">C0</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.53s">±#</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.57s">±$</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.62s">±9</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.68s">±3</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.73s">±=</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.78s">±*</text>
+<text class="f d mu" x="156.6" y="46" opacity="0" style="animation-delay:0.82s">±0</text>
+<text class="r d mu" x="156.6" y="46" style="animation-delay:0.88s">±0</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.20s">$FB</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.25s">C3&gt;</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.30s">02E</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.35s">77D</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.40s">+8B</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.45s">P%=</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.50s">P+1</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.55s">P%/</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.60s">PD/</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.65s">P7/</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.70s">PR5</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.75s">PR&gt;</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.80s">PRA</text>
+<text class="f lb" x="240" y="26" fill="#C4580E" opacity="0" style="animation-delay:0.85s">PR9</text>
+<text class="r lb" x="240" y="26" fill="#C4580E" style="animation-delay:0.90s">PRS</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.23s">$9</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.28s">+7</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.33s">32</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.38s">B4</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.43s">%1</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.48s">ED</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.53s">=8</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.58s">1=</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.62s">1C</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.68s">1&amp;</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.73s">12</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.78s">1=</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.83s">1&lt;</text>
+<text class="f v" x="240" y="46" opacity="0" style="animation-delay:0.88s">1$</text>
+<text class="r v" x="240" y="46" style="animation-delay:0.93s">10</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.25s">/%</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.30s">A%</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.35s">5/</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.40s">7=</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.45s">E&gt;</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.50s">EF</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.55s">C0</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.60s">±#</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.65s">±$</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.70s">±9</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.75s">±3</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.80s">±=</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.85s">±*</text>
+<text class="f d mu" x="266.6" y="46" opacity="0" style="animation-delay:0.90s">±0</text>
+<text class="r d mu" x="266.6" y="46" style="animation-delay:0.95s">±0</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.28s">13/3/E3</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.33s">*4B$F%&lt;</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.38s">R%*##$&amp;</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.43s">R9FC3%B</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.48s">RE#95A#</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.53s">RE6&gt;DDF</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.58s">REV=&gt;&amp;%</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.62s">REV4%7%</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.68s">REVIB$&lt;</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.73s">REVI71*</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.78s">REVIEAA</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.83s">REVIE#D</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.88s">REVIEW+</text>
+<text class="f lb" x="350" y="26" fill="#0B7FA8" opacity="0" style="animation-delay:0.93s">REVIEW7</text>
+<text class="r lb" x="350" y="26" fill="#0B7FA8" style="animation-delay:0.98s">REVIEWS</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.30s">B</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.35s">2</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.40s">8</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.45s">B</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.50s">6</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.55s">2</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.60s">3</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.65s">0</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.70s">7</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.75s">C</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.80s">6</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.85s">8</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.90s">1</text>
+<text class="f v" x="350" y="46" opacity="0" style="animation-delay:0.95s">D</text>
+<text class="r v" x="350" y="46" style="animation-delay:1.00s">0</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.33s">/%</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.38s">A%</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.43s">5/</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.48s">7=</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.53s">E&gt;</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.57s">EF</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.62s">C0</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.68s">±#</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.73s">±$</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.78s">±9</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.82s">±3</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.88s">±=</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.93s">±*</text>
+<text class="f d mu" x="365.8" y="46" opacity="0" style="animation-delay:0.98s">±0</text>
+<text class="r d mu" x="365.8" y="46" style="animation-delay:1.03s">±0</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.35s">&amp;%35#=</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.40s">4/&amp;02C</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.45s">*C2&gt;DA</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.50s">I4E5B9</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.55s">I7+8*%</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.60s">IS0=6D</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.65s">ISF4#+</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.70s">ISSE&lt;4</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.75s">ISS15B</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.80s">ISS16+</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.85s">ISSU+&gt;</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.90s">ISSU1+</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:0.95s">ISSUE5</text>
+<text class="f lb" x="20" y="66" fill="#C4306A" opacity="0" style="animation-delay:1.00s">ISSUEB</text>
+<text class="r lb" x="20" y="66" fill="#C4306A" style="animation-delay:1.05s">ISSUES</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.38s">E</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.42s">&amp;</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.47s">8</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.53s">/</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.57s">7</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.62s">1</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.68s">&lt;</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.73s">8</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.78s">5</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.82s">E</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.88s">#</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.93s">=</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:0.98s">&amp;</text>
+<text class="f v" x="20" y="86" opacity="0" style="animation-delay:1.02s">1</text>
+<text class="r v" x="20" y="86" style="animation-delay:1.08s">3</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.40s">/%</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.45s">A%</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.50s">5/</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.55s">7=</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.60s">E&gt;</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.65s">EF</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.70s">C0</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.75s">±#</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.80s">±$</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.85s">±9</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.90s">±3</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:0.95s">±=</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:1.00s">±*</text>
+<text class="f d mu" x="35.8" y="86" opacity="0" style="animation-delay:1.05s">±0</text>
+<text class="r d mu" x="35.8" y="86" style="animation-delay:1.10s">±0</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.42s">C257=9&lt;/A</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.47s">BB5/1&gt;#F3</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.53s">F7&amp;7%$79&gt;</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.57s">F8&lt;45&amp;BE4</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.62s">FOF=63711</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.68s">FOL38%/B1</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.73s">FOLB3E*57</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.78s">FOLL2F%7$</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.82s">FOLLOCE&lt;B</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.88s">FOLLOA0F$</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.93s">FOLLOW&lt;&amp;#</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:0.98s">FOLLOWE0#</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:1.03s">FOLLOWE33</text>
+<text class="f lb" x="130" y="66" fill="#9A6700" opacity="0" style="animation-delay:1.07s">FOLLOWER*</text>
+<text class="r lb" x="130" y="66" fill="#9A6700" style="animation-delay:1.12s">FOLLOWERS</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.45s">C</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.50s">2</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.55s">%</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.60s">B</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.65s">D</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.70s">4</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.75s">3</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.80s">=</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.85s">*</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.90s">D</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:0.95s">E</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:1.00s">F</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:1.05s">3</text>
+<text class="f v" x="130" y="86" opacity="0" style="animation-delay:1.10s">&lt;</text>
+<text class="r v" x="130" y="86" style="animation-delay:1.15s">6</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.48s">/%</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.53s">A%</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.58s">5/</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.62s">7=</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.68s">E&gt;</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.73s">EF</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.78s">C0</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.83s">±#</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.88s">±$</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.93s">±9</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:0.98s">±3</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:1.03s">±=</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:1.08s">±*</text>
+<text class="f d mu" x="145.8" y="86" opacity="0" style="animation-delay:1.12s">±0</text>
+<text class="r d mu" x="145.8" y="86" style="animation-delay:1.18s">±0</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.50s">*363%*</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.55s">C1E5*5</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.60s">F547&amp;1</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.65s">SB/EC#</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.70s">S+&gt;AF*</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.75s">ST/&amp;E3</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.80s">ST/&lt;A%</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.85s">STR&amp;50</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.90s">STRAD1</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:0.95s">STR+#9</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:1.00s">STRE67</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:1.05s">STRE$+</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:1.10s">STREA=</text>
+<text class="f lb" x="240" y="66" fill="#1F60C4" opacity="0" style="animation-delay:1.15s">STREA3</text>
+<text class="r lb" x="240" y="66" fill="#1F60C4" style="animation-delay:1.20s">STREAK</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.53s">E6</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.58s">+%</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.62s">C3</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.68s">EA</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.73s">+%</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.78s">&amp;1</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.83s">02</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.88s">1#</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.93s">1$</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:0.98s">1=</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:1.02s">1&amp;</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:1.08s">1F</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:1.12s">1F</text>
+<text class="f v" x="240" y="86" opacity="0" style="animation-delay:1.18s">1D</text>
+<text class="r v" x="240" y="86" style="animation-delay:1.23s">1d</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.55s">**3 2</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.60s">A67 8</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.65s">15B %</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.70s">m22 B</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.75s">m0% C</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.80s">mC# 0</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.85s">ma# 3</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.90s">ma7 $</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:0.95s">maB *</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:1.00s">max 7</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:1.05s">max +</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:1.10s">max 6</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:1.15s">max %</text>
+<text class="f n" x="266.6" y="86" opacity="0" style="animation-delay:1.20s">max =</text>
+<text class="r n" x="266.6" y="86" style="animation-delay:1.25s">max 3</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.58s">/1&amp;ED7</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.63s">879+C4</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.68s">1049BE</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.73s">A5&gt;+8#</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.78s">AC840=</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.83s">AC%&gt;*1</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.88s">ACAE3%</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.93s">ACT$F&amp;</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:0.98s">ACTC48</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:1.03s">ACT&lt;8D</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:1.08s">ACTI4*</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:1.12s">ACTIB/</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:1.18s">ACTIV1</text>
+<text class="f lb" x="350" y="66" fill="#8F3BB8" opacity="0" style="animation-delay:1.23s">ACTIV&lt;</text>
+<text class="r lb" x="350" y="66" fill="#8F3BB8" style="animation-delay:1.28s">ACTIVE</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.60s">E85D49</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.65s">1B$0%=</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.70s">B500A=</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.75s">1$F*26</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.80s">1*#C2$</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.85s">14#B#5</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.90s">144*26</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:0.95s">14//+#</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:1.00s">14/*16</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:1.05s">14/&gt;=$</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:1.10s">14/306</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:1.15s">14/38+</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:1.20s">14/36*</text>
+<text class="f v" x="350" y="86" opacity="0" style="animation-delay:1.25s">14/36=</text>
+<text class="r v" x="350" y="86" style="animation-delay:1.30s">14/365</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.63s">EFA41</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.68s">D+*EC</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.73s">F&amp;&lt;7%</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.78s">S#4&gt;3</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.83s">S%534</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.88s">S*&lt;&gt;2</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.93s">ST3B9</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:0.98s">ST&amp;#%</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:1.03s">ST#80</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:1.08s">STAC2</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:1.12s">STA4$</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:1.18s">STA&lt;$</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:1.23s">STAR6</text>
+<text class="f lb" x="20" y="106" fill="#C4580E" opacity="0" style="animation-delay:1.28s">STAR%</text>
+<text class="r lb" x="20" y="106" fill="#C4580E" style="animation-delay:1.33s">STARS</text>
 <text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.65s">B</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.70s">6</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.75s">2</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.80s">3</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.85s">0</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.90s">7</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.95s">C</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.00s">6</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.05s">8</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.10s">1</text>
-<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.15s">D</text>
-<text class="r v" x="20" y="126" style="animation-delay:1.20s">0</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.53s">*$7*&gt;A</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.58s">7&amp;C3E0</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.62s">6F20&lt;8</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.68s">P9/55*</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.73s">P86BD$</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.78s">PU1671</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.83s">PU&gt;19#</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.88s">PUB$#7</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.93s">PUB1FD</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.98s">PUB3+D</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.02s">PUBLF7</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.08s">PUBL3C</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.12s">PUBLI6</text>
-<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.18s">PUBLI3</text>
-<text class="r lb" x="130" y="106" fill="#0B7FA8" style="animation-delay:1.23s">PUBLIC</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.55s">B</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.60s">8</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.65s">&gt;</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.70s">#</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.75s">&lt;</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.80s">1</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.85s">#</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.90s">7</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.95s">$</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.00s">E</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.05s">$</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.10s">&amp;</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.15s">+</text>
-<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.20s">3</text>
-<text class="r v" x="130" y="126" style="animation-delay:1.25s">5</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.58s">1$1/0</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.63s">2+72*</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.68s">756B8</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.73s">r61*E</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.78s">r67&amp;2</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.83s">r15F5</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.88s">reA#1</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.93s">re&amp;79</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.98s">re/4C</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.03s">rep$B</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.08s">rep=*</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.12s">repC2</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.18s">repo9</text>
-<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.23s">repo9</text>
-<text class="r n" x="145.8" y="126" style="animation-delay:1.28s">repos</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.60s">E#7C&lt;</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.65s">7745/</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.70s">*&lt;%1&gt;</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.75s">LA4$&amp;</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.80s">L*AF&gt;</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.85s">L1D9%</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.90s">LA2E$</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.95s">LA&lt;&amp;2</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.00s">LA#%/</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.05s">LAN%0</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.10s">LAN59</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.15s">LAN4E</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.20s">LANG$</text>
-<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.25s">LANG=</text>
-<text class="r lb" x="240" y="106" fill="#C4306A" style="animation-delay:1.30s">LANGS</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.63s">B</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.68s">8</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.73s">&gt;</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.78s">#</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.83s">&lt;</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.88s">1</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.93s">#</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.98s">7</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.03s">$</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.08s">E</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.12s">$</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.18s">&amp;</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.23s">+</text>
-<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.28s">3</text>
-<text class="r v" x="240" y="126" style="animation-delay:1.33s">5</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.65s">&lt;B&amp;=F7</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.70s">=05F&lt;C</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.75s">34&gt;&amp;=2</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.80s">M14$#F</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.85s">M98+E3</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.90s">ME&lt;==1</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.95s">ME5#*&amp;</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.00s">MERCC0</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.05s">MERFE4</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.10s">MER#8F</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.15s">MERG25</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.20s">MERG85</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.25s">MERGE%</text>
-<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.30s">MERGE&gt;</text>
-<text class="r lb" x="350" y="106" fill="#9A6700" style="animation-delay:1.35s">MERGED</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.68s">5</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.73s">2</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.78s">0</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.83s">7</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.88s">+</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.93s">2</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.98s">6</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.03s">2</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.08s">=</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.12s">6</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.18s">3</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.23s">A</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.28s">3</text>
-<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.33s">&lt;</text>
-<text class="r v" x="350" y="126" style="animation-delay:1.38s">9</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.70s">53&lt;</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.75s">=EB</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.80s">F/8</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.85s">1A0</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.90s">7&lt;$</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.95s">P04</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.00s">P26</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.05s">P3F</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.10s">P$=</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.15s">P7$</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.20s">PR9</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.25s">PR1</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.30s">PR8</text>
-<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.35s">PR6</text>
-<text class="r n" x="365.8" y="126" style="animation-delay:1.40s">PRs</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.73s">E*5D$= 5 /E 3&gt;</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.78s">w+446A * 25 *E</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.83s">we1$/9 # /2 DB</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.88s">wee98C 3 $$ 96</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.93s">week1&amp; &amp; 2&lt; 50</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.98s">weeklF E 83 FA</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.03s">weekly 9 6* 7#</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.08s">weekly 5 18 83</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.12s">weekly · &amp;= 1E</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.18s">weekly · F0 0&gt;</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.23s">weekly · 1+ #8</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.28s">weekly · 12 /1</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.33s">weekly · 12 DD</text>
-<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.38s">weekly · 12 mB</text>
-<text class="r n" x="20" y="198" style="animation-delay:1.43s">weekly · 12 mo</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:0.75s">&amp;3#F 93</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:0.80s">2EEA 67</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:0.85s">p428 $7</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:0.90s">p05F 12</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:0.95s">peA6 *A</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.00s">peE&gt; 33</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.05s">pea0 B0</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.10s">pea# 49</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.15s">peak 93</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.20s">peak #*</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.25s">peak 8%</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.30s">peak 0F</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.35s">peak 2F</text>
-<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.40s">peak 2A</text>
-<text class="r n" x="460" y="198" text-anchor="end" style="animation-delay:1.45s">peak 26</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:0.78s">4/30 +0</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:0.83s">788B /C</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:0.88s">S%## &lt;1</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:0.93s">S&amp;&gt;F %9</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:0.98s">Sh48 +*</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.03s">ShBC 49</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.08s">Shi7 /=</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.13s">Shi&gt; 6/</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.18s">Ship D&amp;</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.23s">Ship 2&amp;</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.28s">Ship %7</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.33s">Ship &gt;*</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.38s">Ship I7</text>
-<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.43s">Ship I6</text>
-<text class="r sk" x="111" y="226" fill="#1F60C4" style="animation-delay:1.48s">Ship It</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.70s">2</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.75s">8</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.80s">B</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.85s">6</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.90s">2</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:0.95s">3</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.00s">0</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.05s">7</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.10s">C</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.15s">6</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.20s">8</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.25s">1</text>
+<text class="f v" x="20" y="126" opacity="0" style="animation-delay:1.30s">D</text>
+<text class="r v" x="20" y="126" style="animation-delay:1.35s">0</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:0.68s">/%</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:0.73s">A%</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:0.78s">5/</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:0.83s">7=</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:0.88s">E&gt;</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:0.93s">EF</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:0.98s">C0</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:1.03s">±#</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:1.08s">±$</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:1.12s">±9</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:1.18s">±3</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:1.23s">±=</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:1.28s">±*</text>
+<text class="f d mu" x="35.8" y="126" opacity="0" style="animation-delay:1.33s">±0</text>
+<text class="r d mu" x="35.8" y="126" style="animation-delay:1.38s">±0</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.70s">*$7*&gt;A</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.75s">7&amp;C3E0</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.80s">6F20&lt;8</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.85s">P9/55*</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.90s">P86BD$</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:0.95s">PU1671</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.00s">PU&gt;19#</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.05s">PUB$#7</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.10s">PUB1FD</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.15s">PUB3+D</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.20s">PUBLF7</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.25s">PUBL3C</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.30s">PUBLI6</text>
+<text class="f lb" x="130" y="106" fill="#0B7FA8" opacity="0" style="animation-delay:1.35s">PUBLI3</text>
+<text class="r lb" x="130" y="106" fill="#0B7FA8" style="animation-delay:1.40s">PUBLIC</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.73s">B</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.78s">8</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.83s">&gt;</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.88s">#</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.93s">&lt;</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:0.98s">1</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.03s">#</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.08s">7</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.12s">$</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.18s">E</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.23s">$</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.28s">&amp;</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.33s">+</text>
+<text class="f v" x="130" y="126" opacity="0" style="animation-delay:1.38s">3</text>
+<text class="r v" x="130" y="126" style="animation-delay:1.43s">5</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.75s">1$1/0</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.80s">2+72*</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.85s">756B8</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.90s">r61*E</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:0.95s">r67&amp;2</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.00s">r15F5</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.05s">reA#1</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.10s">re&amp;79</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.15s">re/4C</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.20s">rep$B</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.25s">rep=*</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.30s">repC2</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.35s">repo9</text>
+<text class="f n" x="145.8" y="126" opacity="0" style="animation-delay:1.40s">repo9</text>
+<text class="r n" x="145.8" y="126" style="animation-delay:1.45s">repos</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.78s">E#7C&lt;</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.83s">7745/</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.88s">*&lt;%1&gt;</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.93s">LA4$&amp;</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:0.98s">L*AF&gt;</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.03s">L1D9%</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.08s">LA2E$</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.13s">LA&lt;&amp;2</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.18s">LA#%/</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.23s">LAN%0</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.28s">LAN59</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.33s">LAN4E</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.38s">LANG$</text>
+<text class="f lb" x="240" y="106" fill="#C4306A" opacity="0" style="animation-delay:1.43s">LANG=</text>
+<text class="r lb" x="240" y="106" fill="#C4306A" style="animation-delay:1.48s">LANGS</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.80s">B</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.85s">8</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.90s">&gt;</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:0.95s">#</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.00s">&lt;</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.05s">1</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.10s">#</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.15s">7</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.20s">$</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.25s">E</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.30s">$</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.35s">&amp;</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.40s">+</text>
+<text class="f v" x="240" y="126" opacity="0" style="animation-delay:1.45s">3</text>
+<text class="r v" x="240" y="126" style="animation-delay:1.50s">5</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.80s">&lt;B&amp;=F7</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.85s">=05F&lt;C</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.90s">34&gt;&amp;=2</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:0.95s">M14$#F</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.00s">M98+E3</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.05s">ME&lt;==1</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.10s">ME5#*&amp;</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.15s">MERCC0</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.20s">MERFE4</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.25s">MER#8F</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.30s">MERG25</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.35s">MERG85</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.40s">MERGE%</text>
+<text class="f lb" x="350" y="106" fill="#9A6700" opacity="0" style="animation-delay:1.45s">MERGE&gt;</text>
+<text class="r lb" x="350" y="106" fill="#9A6700" style="animation-delay:1.50s">MERGED</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.80s">5</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.85s">2</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.90s">0</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:0.95s">7</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.00s">+</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.05s">2</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.10s">6</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.15s">2</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.20s">=</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.25s">6</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.30s">3</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.35s">A</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.40s">3</text>
+<text class="f v" x="350" y="126" opacity="0" style="animation-delay:1.45s">&lt;</text>
+<text class="r v" x="350" y="126" style="animation-delay:1.50s">9</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.80s">53&lt;</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.85s">=EB</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.90s">F/8</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:0.95s">1A0</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.00s">7&lt;$</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.05s">P04</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.10s">P26</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.15s">P3F</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.20s">P$=</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.25s">P7$</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.30s">PR9</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.35s">PR1</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.40s">PR8</text>
+<text class="f n" x="365.8" y="126" opacity="0" style="animation-delay:1.45s">PR6</text>
+<text class="r n" x="365.8" y="126" style="animation-delay:1.50s">PRs</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.80s">E*5D$= 5 /E 3&gt;</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.85s">w+446A * 25 *E</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.90s">we1$/9 # /2 DB</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:0.95s">wee98C 3 $$ 96</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.00s">week1&amp; &amp; 2&lt; 50</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.05s">weeklF E 83 FA</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.10s">weekly 9 6* 7#</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.15s">weekly 5 18 83</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.20s">weekly · &amp;= 1E</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.25s">weekly · F0 0&gt;</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.30s">weekly · 1+ #8</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.35s">weekly · 12 /1</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.40s">weekly · 12 DD</text>
+<text class="f n" x="20" y="198" opacity="0" style="animation-delay:1.45s">weekly · 12 mB</text>
+<text class="r n" x="20" y="198" style="animation-delay:1.50s">weekly · 12 mo</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:0.80s">&amp;3#F 93</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:0.85s">2EEA 67</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:0.90s">p428 $7</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:0.95s">p05F 12</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.00s">peA6 *A</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.05s">peE&gt; 33</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.10s">pea0 B0</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.15s">pea# 49</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.20s">peak 93</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.25s">peak #*</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.30s">peak 8%</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.35s">peak 0F</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.40s">peak 2F</text>
+<text class="f n" x="460" y="198" text-anchor="end" opacity="0" style="animation-delay:1.45s">peak 2A</text>
+<text class="r n" x="460" y="198" text-anchor="end" style="animation-delay:1.50s">peak 26</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:0.80s">4/30 +0</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:0.85s">788B /C</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:0.90s">S%## &lt;1</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:0.95s">S&amp;&gt;F %9</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.00s">Sh48 +*</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.05s">ShBC 49</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.10s">Shi7 /=</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.15s">Shi&gt; 6/</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.20s">Ship D&amp;</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.25s">Ship 2&amp;</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.30s">Ship %7</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.35s">Ship &gt;*</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.40s">Ship I7</text>
+<text class="f sk" x="111" y="226" fill="#1F60C4" opacity="0" style="animation-delay:1.45s">Ship I6</text>
+<text class="r sk" x="111" y="226" fill="#1F60C4" style="animation-delay:1.50s">Ship It</text>
 <text class="f fv" x="159" y="226" opacity="0" style="animation-delay:0.80s">4$% E ACD6</text>
 <text class="f fv" x="159" y="226" opacity="0" style="animation-delay:0.85s">E&amp;% D #04&amp;</text>
 <text class="f fv" x="159" y="226" opacity="0" style="animation-delay:0.90s">9B&lt; % 61B3</text>
